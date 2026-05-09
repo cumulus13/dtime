@@ -1,0 +1,31 @@
+/target
+**/*.rs.bk
+Cargo.lock
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+temp/
+download/
+downloads/
+PLAN.md
+*.exe
+src/tmp*
+dist/
+dists/
+build/
+# Added entries (1 items)
+target/
+
+# Added entries (1 items)
+pt/
+
+# Added entries (1 items)
+.pt/
+
+# Added entries (1 items)
+*sublime*
+
+# Added entries (1 items)
+*.bak
